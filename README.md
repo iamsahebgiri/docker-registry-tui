@@ -1,7 +1,7 @@
 # docker-registry-tui
 
-[![Release](https://github.com/iamsahebgiri/docker-registry-tui-/actions/workflows/release.yml/badge.svg)](https://github.com/iamsahebgiri/docker-registry-tui-/actions/workflows/release.yml)
-[![Latest release](https://img.shields.io/github/v/release/iamsahebgiri/docker-registry-tui-)](https://github.com/iamsahebgiri/docker-registry-tui-/releases/latest)
+[![Release](https://github.com/iamsahebgiri/docker-registry-tui/actions/workflows/release.yml/badge.svg)](https://github.com/iamsahebgiri/docker-registry-tui/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/iamsahebgiri/docker-registry-tui)](https://github.com/iamsahebgiri/docker-registry-tui/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 A fast, minimal terminal UI for browsing any Docker / OCI registry. Browse repositories and tags, inspect images, and clean up old tags without leaving the terminal. It's a single binary, with no web server, database, or container to run.
@@ -23,7 +23,7 @@ A fast, minimal terminal UI for browsing any Docker / OCI registry. Browse repos
 
 ### Prebuilt binaries
 
-Download the archive for your platform from the [latest release](https://github.com/iamsahebgiri/docker-registry-tui-/releases/latest):
+Download the archive for your platform from the [latest release](https://github.com/iamsahebgiri/docker-registry-tui/releases/latest):
 
 | Platform            | Archive                                     |
 | ------------------- | ------------------------------------------- |
@@ -38,7 +38,7 @@ For example, on macOS Apple Silicon:
 ```sh
 VERSION=v0.1.0
 TARGET=aarch64-apple-darwin
-curl -LO "https://github.com/iamsahebgiri/docker-registry-tui-/releases/download/$VERSION/docker-registry-tui-$VERSION-$TARGET.tar.gz"
+curl -LO "https://github.com/iamsahebgiri/docker-registry-tui/releases/download/$VERSION/docker-registry-tui-$VERSION-$TARGET.tar.gz"
 tar xzf "docker-registry-tui-$VERSION-$TARGET.tar.gz"
 sudo mv "docker-registry-tui-$VERSION-$TARGET/docker-registry-tui" /usr/local/bin/
 ```
@@ -50,7 +50,7 @@ Each release includes a `SHA256SUMS` file for verifying downloads.
 Requires a recent stable [Rust toolchain](https://rustup.rs):
 
 ```sh
-cargo install --git https://github.com/iamsahebgiri/docker-registry-tui-
+cargo install --git https://github.com/iamsahebgiri/docker-registry-tui
 ```
 
 ## Usage
@@ -97,8 +97,8 @@ Prefer the `REGISTRY_PASSWORD` variable over `--password`, since command-line fl
 ## Development
 
 ```sh
-git clone https://github.com/iamsahebgiri/docker-registry-tui-
-cd docker-registry-tui-
+git clone https://github.com/iamsahebgiri/docker-registry-tui
+cd docker-registry-tui
 cargo test
 cargo run -- localhost:5000
 ```
